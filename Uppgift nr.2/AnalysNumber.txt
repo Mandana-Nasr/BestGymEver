@@ -1,0 +1,6 @@
+Number of ones: 177
+Number of twos: 154
+Number of threes: 171
+Number of fours: 155
+Number of fives: 177
+Number of sixes: 166
